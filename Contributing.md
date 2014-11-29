@@ -1,5 +1,4 @@
-Contributing to Arduino JSON
-============================
+*This page contains information intended to developers who would want to bring improvements to the Arduino JSON library.*
 
 If you want to contribute to the project, please:
 
