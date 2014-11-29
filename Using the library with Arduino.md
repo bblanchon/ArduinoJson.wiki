@@ -1,6 +1,3 @@
-Using the library with Arduino
-==============================
-
 This library is primarily design to be used with the Arduino IDE and therefore has a simplified setup procedure for that environment.
 If you don't use the Arduino IDE, please read [Using the library without Arduino](Using the library without Arduino).
 
