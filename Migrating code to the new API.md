@@ -1,5 +1,3 @@
-> *This page explains how to convert you existing code written for Arduino JSON v3 to the new API introduced in v4*
-
 Arduino JSON v4 was a major rewrite of the library, and the API changed significantly.
 
 ## Includes
