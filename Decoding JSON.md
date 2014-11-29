@@ -1,4 +1,4 @@
-> *This page contains a detail guide on how to parse a JSON string using the Arduino JSON library*
+> *This page contains a detailed guide on how to parse a JSON string using the Arduino JSON library*
 
 Before writing any code, don't forget to include the header:
 
