@@ -12,7 +12,7 @@ Welcome to the user manual for the Arduino JSON library, an elegant and efficien
 - [Decoding JSON](Decoding JSON)
 - [Encoding JSON](Encoding JSON)
 - [Avoiding pitfalls](Avoiding pitfalls)
-- [Migrating code to new API](Migrating code to new API)
+- [Migrating code to new the API](Migrating code to the new API)
 
 #### Misc
 - [Contributing](Contributing)
