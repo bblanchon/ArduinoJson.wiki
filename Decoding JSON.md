@@ -126,7 +126,7 @@ If the actual value doesn't match the target type, a default value will be retur
 
 If you want to know if some value is present, call `containsKey()`:
 
-    if (root.contains("extra"))
+    if (root.containsKey("extra"))
     {
         // root["extra"] is valid
     }
