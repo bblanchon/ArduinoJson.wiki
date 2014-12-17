@@ -140,7 +140,7 @@ If you want to check the type value has a certain type, call `is<T>()`:
 
 You can also iterate through the key-value pairs of the object:
 
-    for (JsonObject::itertor it=root.begin(); it!=root.end(); ++it)
+    for (JsonObject::iterator it=root.begin(); it!=root.end(); ++it)
     {
       Serial.println(it->key);
       Serial.println(i->value.asString());
