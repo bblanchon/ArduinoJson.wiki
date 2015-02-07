@@ -23,5 +23,5 @@ Just add the following line at the top of your program:
 
 Then follow the instructions:
 
-1. [Parsing JSON](Parsin JSON)
-2. [Generating JSON](Generating JSON)
+1. [Decoding JSON](Decoding JSON)
+2. [Encoding JSON](Encoding JSON)
