@@ -16,6 +16,7 @@ Welcome to the user manual for the Arduino JSON library, an elegant and efficien
 
 #### Misc
 - [Contributing](Contributing)
+- [Projects using Arduno JSON library](Projects using ArduinoJson)
 
 ---
 
