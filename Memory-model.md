@@ -1,4 +1,4 @@
-> *This page explains how the memory is manage in the Arduino JSON library*
+> *This page explains how the memory is managed in the Arduino JSON library*
 
 ## Fixed memory allocation
 
