@@ -78,3 +78,8 @@ By Synox
 ![Spark Transport Display](images/SparkTransportDisplay.jpg)
 
 https://github.com/synox/spark-transport-display
+
+## FireStep
+Arduino stepper library for FirePick Delta uses ArduinoJson to implement JSON Query By Example style of command interaction.
+
+https://github.com/firepick1/FireStep
