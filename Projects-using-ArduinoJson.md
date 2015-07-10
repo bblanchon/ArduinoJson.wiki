@@ -83,3 +83,9 @@ https://github.com/synox/spark-transport-display
 Arduino stepper library for FirePick Delta uses ArduinoJson to implement JSON Query By Example style of command interaction.
 
 https://github.com/firepick1/FireStep
+
+## ESP8266HueEmulator
+
+Emulate a Philips Hue bridge running on an ESP8266 using the Arduino IDE and addressable WS2812b NeoPixels.
+
+https://github.com/probonopd/ESP8266HueEmulator
