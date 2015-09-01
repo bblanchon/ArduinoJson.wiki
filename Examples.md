@@ -57,7 +57,8 @@ getting the data on JSON format and parsing the buffer:
 ## Example 3: iterators
 
 ```c++
-JsonArray& array;
+char json[] = "[\"A\",\"B\",\"C\"]";
+JsonArray& array = jsonBuffer.parseArray(json);
 
 for(JsonArray::iterator it=array.begin(); it!=array.end(); ++it) 
 {
