@@ -72,7 +72,8 @@ for(JsonArray::iterator it=array.begin(); it!=array.end(); ++it)
 ```
 
 ```c++
-JsonObject& object;
+char json[] = "{\"key\":\"value\"}";
+JsonObject& object = jsonBuffer.parseObject(json);
 
 for(JsonObject::iterator it=object.begin(); it!=object.end(); ++it) 
 {
