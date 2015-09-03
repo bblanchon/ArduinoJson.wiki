@@ -15,6 +15,14 @@ Welcome to the user manual for the Arduino JSON library, an elegant and efficien
 - [Avoiding pitfalls](Avoiding pitfalls)
 - [Migrating code to new the API](Migrating code to the new API)
 
+#### Blog posts
+
+* [Announcement of v5.0](http://blog.benoitblanchon.fr/arduino-json-v5-0/), in September 2015
+* [Announcement of v4.0](http://blog.benoitblanchon.fr/arduino-json-v4-0/), in November 2014
+* [Announcement of v3.0](http://blog.benoitblanchon.fr/arduino-json-v3-0/), in July 2014
+* [Announcement of v2.0](http://blog.benoitblanchon.fr/arduino-json-v2-0/), in July 2014
+* [Announcement of v1.0](http://blog.benoitblanchon.fr/arduino-json-parser/), in January 2014
+
 #### Misc
 - [Contributing](Contributing)
 - [Projects using Arduno JSON library](Projects using ArduinoJson)
