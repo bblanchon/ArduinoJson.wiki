@@ -3,7 +3,10 @@ If you don't use the Arduino IDE, please read [Using the library without Arduino
 
 ## Install the library
 
-[Download the zip package](https://github.com/bblanchon/ArduinoJson/releases) and extract it to:
+ArduinoJson is available in Arduino's Library Manager.
+You can automatically install it from there.
+
+Alternatively you can [download the zip package](https://github.com/bblanchon/ArduinoJson/releases) and extract it to:
 
     <your Arduino Sketch folder>/libraries/ArduinoJson
 
