@@ -71,3 +71,10 @@ Memory is released in `DynamicJsonBuffer`'s destructor, so you don't have to do 
 |-------------------------|------------|
 | JsonArray of N element  | 4 + 8 * N  |
 | JsonObject of N element | 4 + 10 * N |
+
+#### Object size on ESP8266
+
+| Type                    | Size       |
+|-------------------------|------------|
+| JsonArray of N element  | 8 + 24 * N |
+| JsonObject of N element | 8 + 32 * N |
