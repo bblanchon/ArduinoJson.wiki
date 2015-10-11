@@ -21,3 +21,12 @@ Code size        | small :+1:          | big
 Speed            | fast :+1:           | slow
 Cleanup          | automatic<sup>(2)</sup> | automatic
 Reusable         | no<sup>(3)</sup>   | no<sup>(3)</sup>
+
+### Why does my ESP8266 crashes?
+
+There is a known bug in [Arduino core for ESP8266 WiFi chip](https://github.com/esp8266/Arduino) that has been fixed on [August 25th 2015](https://github.com/esp8266/Arduino/commit/47b7bcbeb5d8640205a4d9c2acd8b3817fd3caaa).
+
+Please make sure you're using a newer version before posting a new issue.
+As I'm writing theses lines, you need to use the "staging" version because the "stable" version is too old.
+
+See also: [issue #101](https://github.com/bblanchon/ArduinoJson/issues/101) and [issue #125](https://github.com/bblanchon/ArduinoJson/issues/125).
