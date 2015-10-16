@@ -22,6 +22,12 @@ Speed            | fast :+1:           | slow
 Cleanup          | automatic<sup>(2)</sup> | automatic
 Reusable         | no<sup>(3)</sup>   | no<sup>(3)</sup>
 
+<sup>(1)</sup> usually, but you can allocate it in the heap with `new StaticJsonBuffer<200>()`
+
+<sup>(2)</sup> if allocated on the stack, see <sup>(1)</sup>
+
+<sup>(3)</sup> there is a workaround (see issues [#72](https://github.com/bblanchon/ArduinoJson/issues/72) and [#115](https://github.com/bblanchon/ArduinoJson/issues/115)) for those who are looking for troubles.
+
 ### Why does my ESP8266 crashes?
 
 There is a known bug in [Arduino core for ESP8266 WiFi chip](https://github.com/esp8266/Arduino) that has been fixed on [August 25th 2015](https://github.com/esp8266/Arduino/commit/47b7bcbeb5d8640205a4d9c2acd8b3817fd3caaa).
