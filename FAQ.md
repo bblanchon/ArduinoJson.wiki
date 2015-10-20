@@ -32,13 +32,6 @@ Reusable         | no<sup>(3)</sup>   | no<sup>(3)</sup>
 
 <sup>(3)</sup> there is a workaround (see issues [#72](https://github.com/bblanchon/ArduinoJson/issues/72) and [#115](https://github.com/bblanchon/ArduinoJson/issues/115)) for those who are looking for troubles.
 
-### The Serial console if empty!
-
-Some platforms need some time to initialize the serial port.
-In that case, you need to add a `delay()` in the setup.
-
-See issue [#112](https://github.com/bblanchon/ArduinoJson/issues/112).
-
 ### I found a memory leak in the library!
 
 This is very unlikely. You're probably using the library incorrectly.
