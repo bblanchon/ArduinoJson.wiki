@@ -1,3 +1,7 @@
+### Compilation fails? Device crashes? Nothing on serial console?
+
+See [Compatibility issues](Compatibility issues) first.
+
 ### Why parsing fails?
 
 The parsing functions, `parseArray()` and `parseObject()`, may fail for 3 reasons:
@@ -27,10 +31,6 @@ Reusable         | no<sup>(3)</sup>   | no<sup>(3)</sup>
 <sup>(2)</sup> if allocated on the stack, see <sup>(1)</sup>
 
 <sup>(3)</sup> there is a workaround (see issues [#72](https://github.com/bblanchon/ArduinoJson/issues/72) and [#115](https://github.com/bblanchon/ArduinoJson/issues/115)) for those who are looking for troubles.
-
-### Why does my ESP8266 crashes?
-
-See [Compatibility issues](Compatibility issues)
 
 ### The Serial console if empty!
 
