@@ -26,3 +26,10 @@ A [pull request](https://github.com/01org/corelibs-edison/pull/18) has been subm
 Until this gets fixed, just insert the following line in your local `cores/arduino/WString.h`:
 
     const char * c_str() const { return buffer; }
+
+## Teensy, and other Arduino compatible boards
+
+Some platforms need some time to initialize the serial port.
+In that case, you need to add a `delay()` in the setup.
+
+See issue [#112](https://github.com/bblanchon/ArduinoJson/issues/112).
