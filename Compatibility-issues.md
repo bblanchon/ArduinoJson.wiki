@@ -1,0 +1,28 @@
+Despite the effort on writing portable code, there are compatibility issues with a few platform.
+
+## Energia (and other alternative IDEs)
+
+Energia is a fork or Arduino IDE for TI devices. It has not been updated for the new Arduino library layout.
+
+Until this gets fix, you need to download the "old-layout" package:
+
+* ~~[ArduinoJson-v5.0.4.zip](https://github.com/bblanchon/ArduinoJson/releases)~~
+* [ArduinoJson-v5.0.4-old-layout.zip](https://github.com/bblanchon/ArduinoJson/releases)
+
+## ESP8266
+
+There is a known bug in [Arduino core for ESP8266 WiFi chip](https://github.com/esp8266/Arduino) that has been fixed on [August 25th 2015](https://github.com/esp8266/Arduino/commit/47b7bcbeb5d8640205a4d9c2acd8b3817fd3caaa).
+
+Please make sure you're using a newer version before posting a new issue.
+As I'm writing theses lines, you need to use the "staging" version because the "stable" version is too old.
+
+See also: [issue #101](https://github.com/bblanchon/ArduinoJson/issues/101) and [issue #125](https://github.com/bblanchon/ArduinoJson/issues/125).
+
+## Intel Edison
+
+This is a known bug in [Arduino core for Intel Edison](https://github.com/01org/corelibs-edison).
+A [pull request](https://github.com/01org/corelibs-edison/pull/18) has been submitted but is still waiting for approval.
+
+Until this gets fixed, just insert the following line in your local `cores/arduino/WString.h`:
+
+    const char * c_str() const { return buffer; }
