@@ -31,9 +31,17 @@ Until this gets fixed, just insert the following line in your local `cores/ardui
 
     const char * c_str() const { return buffer; }
 
+On Windows, the file is likely to be located here:
+
+```
+%APPDATA%\Arduino15\packages\Intel\hardware\i686\1.6.2+1.0\cores\arduino\WString.h
+```
+
+See issues [#123](https://github.com/bblanchon/ArduinoJson/issues/123) and [#138](https://github.com/bblanchon/ArduinoJson/issues/138)
+
 ## Teensy, and other Arduino compatible boards
 
 Some platforms need some time to initialize the serial port.
-In that case, you need to add a `delay()` in the setup.
+In that case, you need to add a `delay(1000)` in the `setup()` function.
 
 See issue [#112](https://github.com/bblanchon/ArduinoJson/issues/112).
