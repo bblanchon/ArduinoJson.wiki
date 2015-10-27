@@ -56,7 +56,7 @@ See [ArduinoJson: Avoiding pitfalls](https://github.com/bblanchon/ArduinoJson/wi
 
 `StaticJsonBuffer` and `DynamicJsonBuffer` are designed to be throwaway memory pool, they are not intended to be reused. 
 
-There is a reason behind this.
+##### 1. There is a reason behind this.
 
 Imagine a `clear()` function is available, someone could write:
 
@@ -70,3 +70,27 @@ And in this case `myObject` and `myArray` would point to the exact same location
 Therefore, any modification of one would corrupt the other.
 
 That's why `StaticJsonBuffer` and `DynamicJsonBuffer` have been design to force you to use them in a scope.
+
+##### 2. Allocating a `StaticJsonBuffer` is not expensive
+
+Destructing an constructing a new `StaticJsonBuffer` is not expensive, it's exactly the same cost as the `clear()` function above.
+
+##### 3. A workaround
+
+What follows next is a workaround for those who are more clever than me and want to write unsafe code.
+
+:warning: Children: don't do this at home! :warning:
+
+Here is how you can write your own `clear()` function:
+
+```c++
+template<typename T>
+void clear(T& instance)
+{
+    instance = T();
+}
+```
+
+This will never be a part of the library.
+
+See issues [#72](https://github.com/bblanchon/ArduinoJson/issues/72), [#115](https://github.com/bblanchon/ArduinoJson/issues/115), [#141](https://github.com/bblanchon/ArduinoJson/issues/141)
