@@ -51,3 +51,22 @@ A positive side effect of following this recommandation is that the code is safe
 See issues [#72](https://github.com/bblanchon/ArduinoJson/issues/72), [#87](https://github.com/bblanchon/ArduinoJson/issues/87), [#115](https://github.com/bblanchon/ArduinoJson/issues/115), [#135](https://github.com/bblanchon/ArduinoJson/issues/135)
 
 See [ArduinoJson: Avoiding pitfalls](https://github.com/bblanchon/ArduinoJson/wiki/Avoiding%20pitfalls)
+
+### How to reuse a `JsonBuffer`?
+
+`StaticJsonBuffer` and `DynamicJsonBuffer` are designed to be throwaway memory pool, they are not intended to be reused. 
+
+There is a reason behind this.
+
+Imagine a `clear()` function is available, someone could write:
+
+```c++
+JsonObject& myObject = jsonBuffer.createObject();
+jsonBuffer.clear(); 
+JsonArray& myArray = jsonBuffer.createArray();
+```
+
+And in this case `myObject` and `myArray` would point to the exact same location.
+Therefore, any modification of one would corrupt the other.
+
+That's why `StaticJsonBuffer` and `DynamicJsonBuffer` have been design to force you to use them in a scope.
