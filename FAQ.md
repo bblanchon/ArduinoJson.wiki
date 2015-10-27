@@ -54,7 +54,7 @@ See [ArduinoJson: Avoiding pitfalls](https://github.com/bblanchon/ArduinoJson/wi
 
 ### How to reuse a `JsonBuffer`?
 
-`StaticJsonBuffer` and `DynamicJsonBuffer` are designed to be throwaway memory pool, they are not intended to be reused. 
+`StaticJsonBuffer` and `DynamicJsonBuffer` are designed to be throwaway memory pools, they are not intended to be reused. 
 
 ##### 1. There is a reason behind this.
 
