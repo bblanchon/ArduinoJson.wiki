@@ -70,6 +70,7 @@ And in this case `myObject` and `myArray` would point to the exact same location
 Therefore, any modification of one would corrupt the other.
 
 That's why `StaticJsonBuffer` and `DynamicJsonBuffer` have been design to force you to use them in a scope.
+If you believe you need a `clear()` function, then you're not using the library properly.
 
 ##### 2. Allocating a `StaticJsonBuffer` is not expensive
 
