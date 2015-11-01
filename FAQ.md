@@ -113,7 +113,7 @@ struct SensorData {
 
 #define SENSORDATA_JSON_SIZE (JSON_OBJECT_SIZE(3))
 
-bool deserialize(SensorData& data, const char* json)
+bool deserialize(SensorData& data, char* json)
 {
     StaticJsonBuffer<SENSORDATA_JSON_SIZE> jsonBuffer;
     JsonObject& root = jsonBuffer.parseObject(json);
