@@ -164,3 +164,5 @@ ssid = network["ssid"].asString();
 ssid = network["ssid"].as<const char*>();
 ssid = network["ssid"].as<String>();
 ```
+
+See issue [#118](https://github.com/bblanchon/ArduinoJson/issues/118) and [#146](https://github.com/bblanchon/ArduinoJson/issues/146)
