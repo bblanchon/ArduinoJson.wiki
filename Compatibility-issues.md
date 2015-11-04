@@ -45,3 +45,13 @@ Some platforms need some time to initialize the serial port.
 In that case, you need to add a `delay(1000)` in the `setup()` function.
 
 See issue [#112](https://github.com/bblanchon/ArduinoJson/issues/112).
+
+## Punch Through Design products, like the Lightblue Bean
+
+The `String` class in Lightblue Bean core for Arduino is [missing all functions for floating point values](https://www.diffchecker.com/0s9u6xy1).
+
+There is a temporary workaround for this issue: on your local copy of ArduinoJson remove the implementation of `String JsonVariant::as<String>()` from `JsonVariant.cpp`
+
+Hopefully [the issue](https://github.com/PunchThrough/PunchThrough-BEAN-Arduino-Firmware/issues/23) will be fix in the core.
+
+See issue [#142](https://github.com/bblanchon/ArduinoJson/issues/142)
