@@ -10,6 +10,14 @@
 #### JsonArray::size()
 #### JsonArray::success()
 
+## JsonBuffer
+
+#### JsonBuffer::createArray()
+#### JsonBuffer::createObject()
+#### JsonBuffer::parseArray()
+#### JsonBuffer::parseObject()
+#### JsonBuffer::strdup()
+
 ## JsonObject
 
 #### JsonArray::get()
