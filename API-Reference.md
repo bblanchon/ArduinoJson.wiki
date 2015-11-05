@@ -6,7 +6,7 @@
 
 ##### Description
 
-Adds items to the array.
+Adds a value to end of the array.
 
 ##### Signatures
 
@@ -28,6 +28,18 @@ bool add(JsonArray &array);
 bool add(JsonObject &object);
 bool add(const JsonVariant &variant);
 ```
+
+##### Arguments
+
+`value`: the value to add to the array.
+
+`decimals`: the number of digits to print after the decimal point.
+
+##### Return value
+
+`true` if the value was successfully added.
+
+`false` if there was not enough memory in the `JsonBuffer`.
 
 ##### Example
 
