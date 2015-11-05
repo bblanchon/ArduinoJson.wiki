@@ -8,6 +8,27 @@
 
 Adds items to the array.
 
+##### Signatures
+
+```c++
+bool add(bool value);
+bool add(float value, uint8_t decimals = 2);
+bool add(double value, uint8_t decimals = 2);
+bool add(signed char value);
+bool add(signed long value);
+bool add(signed int value);
+bool add(signed short value);
+bool add(unsigned char value);
+bool add(unsigned long value);
+bool add(unsigned int value);
+bool add(unsigned short value);
+bool add(const char *value);
+bool add(const String &value);
+bool add(JsonArray &array);
+bool add(JsonObject &object);
+bool add(const JsonVariant &variant);
+```
+
 ##### Example
 
 ```c++
