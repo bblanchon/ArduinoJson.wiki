@@ -61,29 +61,148 @@ will write
 #### JsonArray::operator[]
 #### JsonArray::removeAt()
 #### JsonArray::set()
+
+##### Description
+
+set a value to index position of the array.
+
+##### Signatures
+
+void set(size_t index, bool value);
+void set(size_t index, float value, uint8_t decimals = 2);
+void set(size_t index, double value, uint8_t decimals = 2);
+void set(size_t index, signed char value);
+void set(size_t index, signed long value);
+void set(size_t index, signed int value);
+void set(size_t index, signed short value);
+void set(size_t index, unsigned char value);
+void set(size_t index, unsigned long value);
+void set(size_t index, unsigned int value);
+void set(size_t index, unsigned short value);
+void set(size_t index, const char *value);
+void set(size_t index, const String &value);
+void set(size_t index, JsonArray &array);
+void set(size_t index, JsonObject &object);
+void set(size_t index, const T &value);
+##### Arguments
+
+##### Return value
+
+##### Example
+
 #### JsonArray::size()
+##### Description
+##### Signatures
+##### Arguments
+##### Return value
+##### Example
+
 #### JsonArray::success()
+##### Description
+##### Signatures
+##### Arguments
+##### Return value
+##### Example
 
 ## JsonBuffer
 
 #### JsonBuffer::createArray()
+##### Description
+##### Signatures
+##### Arguments
+##### Return value
+##### Example
+
 #### JsonBuffer::createObject()
+##### Description
+##### Signatures
+##### Arguments
+##### Return value
+##### Example
 #### JsonBuffer::parseArray()
+##### Description
+##### Signatures
+##### Arguments
+##### Return value
+##### Example
 #### JsonBuffer::parseObject()
+##### Description
+##### Signatures
+##### Arguments
+##### Return value
+##### Example
 #### JsonBuffer::strdup()
+##### Description
+##### Signatures
+##### Arguments
+##### Return value
+##### Example
 
 ## JsonObject
 
 #### JsonArray::get()
+##### Description
+##### Signatures
+##### Arguments
+##### Return value
+##### Example
+
 #### JsonArray::operator[]
+##### Description
+##### Signatures
+##### Arguments
+##### Return value
+##### Example
+
 #### JsonArray::removeAt()
+##### Description
+##### Signatures
+##### Arguments
+##### Return value
+##### Example
+
 #### JsonArray::set()
+##### Description
+##### Signatures
+##### Arguments
+##### Return value
+##### Example
+
 #### JsonArray::size()
+##### Description
+##### Signatures
+##### Arguments
+##### Return value
+##### Example
+
 #### JsonArray::success()
+##### Description
+##### Signatures
+##### Arguments
+##### Return value
+##### Example
 
 ## JsonVariant
 
 #### JsonVariant::get<T>()
+##### Description
+##### Signatures
+##### Arguments
+##### Return value
+##### Example
+
 #### JsonVariant::is<T>()
+##### Description
+##### Signatures
+##### Arguments
+##### Return value
+##### Example
+
 #### JsonVariant::set<T>()
+##### Description
+##### Signatures
+##### Arguments
+##### Return value
+##### Example
+
 #### Implicit conversions
