@@ -163,6 +163,17 @@ Can be very handy to determine the size of a StaticJsonBuffer.
 ##### Example
 
 ## JsonBuffer
+Entry point for using the library.
+
+Handle the memory management (done in derived classes) and calls the parser.
+This abstract class is implemented by StaticJsonBuffer which implements a fixed memory allocation.
+
+CAUTION: NO VIRTUAL DESTRUCTOR!
+If we add a virtual constructor the Arduino compiler will add malloc() and free() to the binary, adding 706 useless bytes.
+virtual ~JsonBuffer() {}
+
+Allocates an empty JsonArray.
+Returns a reference to the new JsonArray or JsonArray::invalid() if the allocation fails.
 
 #### JsonBuffer::createArray()
 ##### Description
@@ -246,6 +257,12 @@ Removes element at specified index.
 ##### Example
 
 ## JsonVariant
+A variant that can be a any value serializable to a JSON value.
+ It can be set to:
+ - a boolean
+ - a char, short, int or a long (signed or unsigned)
+ - a string (const char*)
+ - a reference to a JsonArray or JsonObject
 
 #### JsonVariant::get<T>()
 ##### Description
