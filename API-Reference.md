@@ -1,6 +1,9 @@
 :construction: Work in progress, feel free to edit :construction:
 
 ## JsonArray
+Create an empty JsonArray attached to the specified JsonBuffer.
+You should not call this constructor directly.
+Instead, use JsonBuffer::createArray() or JsonBuffer::parseArray().
 
 ### JsonArray::add()
 
@@ -142,6 +145,8 @@ array.printTo(Serial);
 
 #### JsonArray::size()
 ##### Description
+Returns the size (in bytes) of an array with n elements.
+Can be very handy to determine the size of a StaticJsonBuffer.
 ##### Signatures
 ```c++
 ```
