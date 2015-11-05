@@ -62,7 +62,9 @@ will write
 Gets the value at the specified index.
 
 ##### Signatures
+```c++
 JsonVariant get(size_t index)
+```
 
 ##### Arguments
 `index`
@@ -70,21 +72,31 @@ JsonVariant get(size_t index)
 ##### Return value
 
 ##### Example
-
+```c++
+```
 #### JsonArray::operator[]
 
 ##### Description
 ##### Signatures
+```c++
+```
 ##### Arguments
 ##### Return value
 ##### Example
-
+```c++
+```
 #### JsonArray::removeAt()
 ##### Description
+Removes element at specified index.
 ##### Signatures
+```c++
+void removeAt(size_t index);
+```
 ##### Arguments
 ##### Return value
 ##### Example
+```c++
+```
 
 #### JsonArray::set()
 ##### Description
@@ -92,7 +104,6 @@ JsonVariant get(size_t index)
 Sets the value at specified index.
 
 ##### Signatures
-
 ```c++
 void set(size_t index, bool value);
 void set(size_t index, float value, uint8_t decimals = 2);
@@ -132,10 +143,13 @@ array.printTo(Serial);
 #### JsonArray::size()
 ##### Description
 ##### Signatures
+```c++
+```
 ##### Arguments
 ##### Return value
 ##### Example
-
+```c++
+```
 #### JsonArray::success()
 ##### Description
 ##### Signatures
@@ -158,18 +172,21 @@ array.printTo(Serial);
 ##### Arguments
 ##### Return value
 ##### Example
+
 #### JsonBuffer::parseArray()
 ##### Description
 ##### Signatures
 ##### Arguments
 ##### Return value
 ##### Example
+
 #### JsonBuffer::parseObject()
 ##### Description
 ##### Signatures
 ##### Arguments
 ##### Return value
 ##### Example
+
 #### JsonBuffer::strdup()
 ##### Description
 ##### Signatures
@@ -181,6 +198,7 @@ array.printTo(Serial);
 
 #### JsonArray::get()
 ##### Description
+Gets the value at the specified index.
 ##### Signatures
 ##### Arguments
 ##### Return value
@@ -195,6 +213,7 @@ array.printTo(Serial);
 
 #### JsonArray::removeAt()
 ##### Description
+Removes element at specified index.
 ##### Signatures
 ##### Arguments
 ##### Return value
