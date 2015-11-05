@@ -68,6 +68,7 @@ set a value to index position of the array.
 
 ##### Signatures
 
+```c++
 void set(size_t index, bool value);
 void set(size_t index, float value, uint8_t decimals = 2);
 void set(size_t index, double value, uint8_t decimals = 2);
@@ -84,6 +85,8 @@ void set(size_t index, const String &value);
 void set(size_t index, JsonArray &array);
 void set(size_t index, JsonObject &object);
 void set(size_t index, const T &value);
+```
+
 ##### Arguments
 
 ##### Return value
