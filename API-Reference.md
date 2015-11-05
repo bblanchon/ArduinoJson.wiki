@@ -1,4 +1,4 @@
-:construction: Work in progress, fell free to edit :construction:
+:construction: Work in progress, feel free to edit :construction:
 
 ## JsonArray
 
