@@ -58,13 +58,38 @@ will write
 ```
 
 #### JsonArray::get()
+##### Description
+Gets the value at the specified index.
+
+##### Signatures
+JsonVariant get(size_t index)
+
+##### Arguments
+`index`
+
+##### Return value
+
+##### Example
+
 #### JsonArray::operator[]
-#### JsonArray::removeAt()
-#### JsonArray::set()
 
 ##### Description
+##### Signatures
+##### Arguments
+##### Return value
+##### Example
 
-set a value to index position of the array.
+#### JsonArray::removeAt()
+##### Description
+##### Signatures
+##### Arguments
+##### Return value
+##### Example
+
+#### JsonArray::set()
+##### Description
+
+Sets the value at specified index.
 
 ##### Signatures
 
@@ -88,10 +113,21 @@ void set(size_t index, const T &value);
 ```
 
 ##### Arguments
+`index`: position to set value in array.
+`value`: the value to set in index of array.
 
 ##### Return value
 
+non return value
+
 ##### Example
+```c++
+StaticJsonBuffer<200> jsonBuffer;
+JsonArray& array = jsonBuffer.createArray();
+array.set(0,"hello");
+array.add(1,3.14156, 4);
+array.printTo(Serial);
+```
 
 #### JsonArray::size()
 ##### Description
