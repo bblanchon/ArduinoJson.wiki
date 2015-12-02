@@ -15,7 +15,7 @@ double latitude    = root["data"][0];
 double longitude   = root["data"][1];
 ```
 
-[See complete guide](../Decoding-JSON)
+[See complete guide](Decoding-JSON)
 
 #### Encoding / Generating
 
@@ -35,4 +35,4 @@ root.printTo(Serial);
 // {"sensor":"gps","time":1351824120,"data":[48.756080,2.302038]}
 ```
 
-[See complete guide](../Encoding-JSON)
+[See complete guide](Encoding-JSON)
