@@ -74,7 +74,7 @@ Now, to check if the parsing was successful, you can call `JsonObject::success()
         // Parsing fail
     }
 
-The result can be `false` for tree reasons:
+The result can be `false` for three reasons:
 
 1. the JSON string is invalid,
 2. the JSON string doesn't represent an object,
