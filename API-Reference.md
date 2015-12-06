@@ -220,7 +220,7 @@ void set(size_t index, const char *value);
 void set(size_t index, const String &value);
 void set(size_t index, JsonArray &array);
 void set(size_t index, JsonObject &object);
-void set(size_t index, const T &value);
+void set(size_t index, const JsonVariant &value);
 ```
 
 ##### Arguments
