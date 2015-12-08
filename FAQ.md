@@ -164,7 +164,7 @@ object["key"].is<JsonObject&>(); // returns false
 
 array.add(42);
 array[0].is<const char*>(); // return false
-array[0].is<int>(); // return false
+array[0].is<int>(); // return true
 array[0].is<JsonObject&>(); // return false
 ```
 
