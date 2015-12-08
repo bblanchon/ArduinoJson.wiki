@@ -118,6 +118,7 @@ The template version of `get()` returns a value of the specified type.
 In case of an error (index out of range or incompatible type), the default value of the type `T` is returned.
 
 ##### Example
+
 ```c++
 char json[] = "[1,3.14]";
 StaticJsonBuffer<256> jsonBuffer;
@@ -130,13 +131,31 @@ const char* value2 = array.get(2); // returns NULL
 ### JsonArray::operator[]
 
 ##### Description
+
+A shortcut for `JsonArray::get()` and `JsonArray::set()`, with an array-like syntax.
+
 ##### Signatures
+
 ```c++
+JsonVariant& operator[](size_t index);
+const JsonVariant& operator[](size_t index);
 ```
+
 ##### Arguments
+
+`index`: the zero-based position of the value in the array.
+
 ##### Return value
+
+A reference to the `JsonVariant` in the array.
+
 ##### Example
+
 ```c++
+JsonArray& array = jsonBuffer::createArray();
+array.add(42);
+int value = array[0];
+array[0] = 666;
 ```
 
 ## JsonArray::printTo()
