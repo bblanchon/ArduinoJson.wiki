@@ -168,6 +168,8 @@ array[0].is<int>(); // return false
 array[0].is<JsonObject&>(); // return false
 ```
 
+See issues [#148](https://github.com/bblanchon/ArduinoJson/issues/148) and [#175](https://github.com/bblanchon/ArduinoJson/issues/175).
+
 ### What are the differences between `StaticJsonBuffer` and `DynamicJsonBuffer`?
 
                  | `StaticJsonBuffer`  | `DynamicJsonBuffer`
