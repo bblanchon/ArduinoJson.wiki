@@ -150,6 +150,24 @@ for (int i=0; i<10; i++) {
 
 See issue [#153](https://github.com/bblanchon/ArduinoJson/issues/153)
 
+### How to know the type of a value?
+
+`JsonVariant`, which is the type that hold the values in `JsonArray` and `JsonObject`, provides the method `is<T>()` that returns `true` if the value is of type `T`.
+
+Examples:
+
+```c++
+object["key"] = "value";
+object["key"].is<const char*>(); // returns true
+object["key"].is<int>(); // returns false
+object["key"].is<JsonObject&>(); // returns false
+
+array.add(42);
+array[0].is<const char*>(); // return false
+array[0].is<int>(); // return false
+array[0].is<JsonObject&>(); // return false
+```
+
 ### What are the differences between `StaticJsonBuffer` and `DynamicJsonBuffer`?
 
                  | `StaticJsonBuffer`  | `DynamicJsonBuffer`
