@@ -1,8 +1,13 @@
-:construction: Work in progress, feel free to edit :construction:
+This is the detailed documentation of every class and function of the ArduinoJson library.
+Some parts have been simplified to be easier to understand, so if you look at the source code, you might see some differences.
+
+
 
 ## JsonArray
 
 Represents an array in a JSON object tree.
+
+
 
 ### Constructor
 
@@ -22,6 +27,8 @@ JsonArray& array1 = jsonBuffer.createArray();
 char json[] = "[1,2,3]";
 JsonArray& array2 = jsonBuffer.parseArray(json);
 ```
+
+
 
 ### JsonArray::add()
 
@@ -78,6 +85,8 @@ will write
 ["hello",3.1416]
 ```
 
+
+
 ### JsonArray::get()
 
 ##### Description
@@ -128,6 +137,8 @@ float value1 = array.get<float>(1); // template version of get()
 const char* value2 = array.get(2); // returns NULL
 ```
 
+
+
 ### JsonArray::operator[]
 
 ##### Description
@@ -158,15 +169,17 @@ int value = array[0];
 array[0] = 666;
 ```
 
-## JsonArray::printTo()
 
-### Description
+
+### JsonArray::printTo()
+
+##### Description
 
 Serialize the array to a JSON string.
 
 This will create a compact JSON, if you want a pretty JSON with spaces and line breaks, use `JsonArray::prettyPrint()`
 
-### Signatures
+##### Signatures
 
 ```c++
 size_t printTo(char* buffer, size_t size) const;
@@ -174,7 +187,7 @@ size_t printTo(Print &) const;
 size_t printTo(String &) const;
 ```
 
-### Arguments
+##### Arguments
 
 The destination of the JSON string.
 
@@ -184,11 +197,11 @@ Can be either:
 * an implementation of `Print` (like `Serial`, `EthernetClient`...)
 * a `String` 
 
-### Return value
+##### Return value
 
 The number of bytes written
 
-### Example
+##### Example
 
 ```c++
 StaticJsonBuffer<200> jsonBuffer;
@@ -204,25 +217,44 @@ will write the following string to the serial output:
 ["hello","world"]
 ```
 
-#### JsonArray::removeAt()
+
+
+### JsonArray::removeAt()
+
 ##### Description
-Removes element at specified index.
-##### Signatures
+
+Removes the element at the specified index.
+
+##### Signature
+
 ```c++
 void removeAt(size_t index);
 ```
+
 ##### Arguments
-##### Return value
+
+`index`: the zero-based position of the element in the array.
+
 ##### Example
+
 ```c++
+JsonArray& array = jsonBuffer.createArray();
+array.add("A");
+array.add("B");
+array.add("C");
+array.printTo(Serial); // ["A","B"]
 ```
 
-#### JsonArray::set()
+
+
+### JsonArray::set()
+
 ##### Description
 
 Sets the value at specified index.
 
 ##### Signatures
+
 ```c++
 void set(size_t index, bool value);
 void set(size_t index, float value, uint8_t decimals = 2);
@@ -243,73 +275,125 @@ void set(size_t index, const JsonVariant &value);
 ```
 
 ##### Arguments
+
 `index`: position to set value in array.
 `value`: the value to set in index of array.
 
-##### Return value
-
-non return value
-
 ##### Example
+
 ```c++
 StaticJsonBuffer<200> jsonBuffer;
 JsonArray& array = jsonBuffer.createArray();
 array.set(0,"hello");
 array.add(1,3.14156, 4);
-array.printTo(Serial);
+array.printTo(Serial); // [3.1416]
 ```
 
-#### JsonArray::size()
-##### Description
-Returns the size (in bytes) of an array with n elements.
-Can be very handy to determine the size of a StaticJsonBuffer.
-##### Signatures
 
-##### Arguments
-##### Return value
-##### Example
+
+### JsonArray::size()
+
+##### Description
+
+Returns the number of element in the array.
+
+##### Signature
+
 ```c++
+size_t size() const;
 ```
-#### JsonArray::success()
-##### Description
-##### Signatures
-##### Arguments
+
 ##### Return value
+
+An unsigned integer containing the number of elements in the array.
+
 ##### Example
 
-## JsonBuffer
-Entry point for using the library.
-
-Handle the memory management (done in derived classes) and calls the parser.
-This abstract class is implemented by StaticJsonBuffer which implements a fixed memory allocation.
-
-CAUTION: NO VIRTUAL DESTRUCTOR!
-If we add a virtual constructor the Arduino compiler will add malloc() and free() to the binary, adding 706 useless bytes.
-virtual ~JsonBuffer() {}
-
-Allocates an empty JsonArray.
-Returns a reference to the new JsonArray or JsonArray::invalid() if the allocation fails.
+```c++
+JsonArray& array = jsonBuffer.createArray();
+array.add("hello");
+array.add("world");
+Serial.println(array.size()); // 2
+```
 
 
-**Fixed size.**
-```c++ 
+
+### JsonArray::success()
+
+##### Description
+
+Tells if the array is valid, which can be used:
+
+1. to check if the array was successfully parsed, or
+2. to check if the array was successfully allocated.
+
+##### Signatures
+
+```c++
+bool success() const;
+```
+
+##### Return value
+
+`true` if the array was successfully parsed/allocated.
+`false` if the parsing/allocation failed.
+
+##### Examples
+
+Example 1: parsing success:
+
+```c++
 StaticJsonBuffer<200> jsonBuffer;
-``` 
+JsonArray& array = jsonBuffer.parse("[1,2]");
+Serial.println(array.success()); // true
+```
 
-**Dinamic size.**
-_Returns the size (in bytes) of an object with n elements._
-_Can be very handy to determine the size of a StaticJsonBuffer._
+Example 2: parsing failure:
 
 ```c++
-struct SensorData {
-   const char* name;
-   int time;
-   float value;
-};
-
-#define SENSORDATA_JSON_SIZE (JSON_OBJECT_SIZE(3))
-
+StaticJsonBuffer<200> jsonBuffer;
+JsonArray& array = jsonBuffer.parse("{1,2}");
+Serial.println(array.success()); // false
 ```
+
+Example 3: allocation success:
+
+```c++
+StaticJsonBuffer<200> jsonBuffer;
+JsonArray& array = jsonBuffer.createArray();
+Serial.println(array.success()); // true
+```
+
+Example 4: allocation failure:
+
+```c++
+StaticJsonBuffer<1> jsonBuffer;
+JsonArray& array = jsonBuffer.createArray();
+Serial.println(array.success()); // false
+```
+
+
+:construction:
+
+:construction: Below this line, the writing is still in progress...
+
+:construction:
+
+
+
+## JsonBuffer (DynamicJsonBuffer and StaticJsonBuffer) 
+
+`JsonBuffer` is the entry point for using the library: it handle the memory management and calls the parser.
+
+It implements a speed efficient memory pool and comes in two flavors:
+
+1. `DynamicJsonBuffer` which is allocated on the heap and grows automatically
+2. `StaticJsonBuffer` which is (most likely) allocated on the stack and has a fixed size.
+
+`JsonBuffer` is optimized of fast allocation, but doesn't allow to free the allocated memory block.
+To free a `JsonBuffer`, you must discard the entire object.
+
+This is the source of a lot of question, please read the [FAQ in the wiki](https://github.com/bblanchon/ArduinoJson/wiki/FAQ) for clarifications.
 
 #### JsonBuffer::createArray()
 ##### Description
