@@ -137,3 +137,11 @@ And, of course if you need an indented JSON string:
 > The library is designed to send the JSON string to an implementation of the `Print` interface that is part of Arduino.
 > In the example above we used `Serial`, but they are many other implementations that would work as well, including: `HardwareSerial`,  `SoftwareSerial`, `LiquidCrystal`, `EthernetClient`, `WiFiClient`, `Wire`...
 > When you use this library out of the Arduino environment, it will use it's own implementation of `Print` and everything will be the same.
+
+#### Length of the output data
+
+If you need to know the length of the output data beforehand, use the `measureLength` method:
+
+    int len = array.measureLength();
+
+This comes in handy when you need to calculate the `Content-Length` when posting JSON data over HTTP.
