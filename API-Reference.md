@@ -170,6 +170,56 @@ array[0] = 666;
 ```
 
 
+### JsonArray::prettyPrintTo()
+
+##### Description
+
+Serialize the array to an indented JSON string.
+
+This will create a "prettified" JSON, if you want a compact JSON without space or line break, use `JsonArray::print()`
+
+##### Signatures
+
+```c++
+size_t prettyPrintTo(char* buffer, size_t size) const;
+size_t prettyPrintTo(Print &) const;
+size_t prettyPrintTo(String &) const;
+```
+
+##### Arguments
+
+The destination of the JSON string.
+
+Can be either:
+
+* a `buffer` with specified `size`
+* an implementation of `Print` (like `Serial`, `EthernetClient`...)
+* a `String` 
+
+##### Return value
+
+The number of bytes written
+
+##### Example
+
+```c++
+StaticJsonBuffer<200> jsonBuffer;
+JsonArray& array = jsonBuffer.createArray();
+array.add("hello");
+array.add("world");
+array.printTo(Serial);
+```
+
+will write the following string to the serial output:
+
+```json
+[
+  "hello",
+  "world"
+]
+```
+
+
 
 ### JsonArray::printTo()
 
