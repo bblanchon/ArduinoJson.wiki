@@ -56,4 +56,4 @@ Arduino IDE 1.6.6 bug [#4075](https://github.com/arduino/Arduino/issues/4075) ma
 error: 'namespaceArduinoJson' does not name a type
 ```
 
-You need to roll back to 1.6.5.
+You need to upgrade to 1.6.7.
