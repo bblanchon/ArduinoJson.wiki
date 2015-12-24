@@ -22,7 +22,7 @@ There is a known bug in [Arduino core for ESP8266 WiFi chip](https://github.com/
 Please make sure you're using a newer version before posting a new issue.
 As I'm writing theses lines, **you need to use the "staging" version because the "stable" version is too old**.
 
-See issues [#101](https://github.com/bblanchon/ArduinoJson/issues/101), [#125](https://github.com/bblanchon/ArduinoJson/issues/125) and [#155](https://github.com/bblanchon/ArduinoJson/issues/155).
+See issues [#101](https://github.com/bblanchon/ArduinoJson/issues/101), [#125](https://github.com/bblanchon/ArduinoJson/issues/125), [#155](https://github.com/bblanchon/ArduinoJson/issues/155) and [#185](https://github.com/bblanchon/ArduinoJson/issues/185).
 
 ## Intel Edison
 
