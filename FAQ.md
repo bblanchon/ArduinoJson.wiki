@@ -152,7 +152,7 @@ for (int i=0; i<10; i++) {
 
 See issue [#153](https://github.com/bblanchon/ArduinoJson/issues/153) and [#160](https://github.com/bblanchon/ArduinoJson/issues/160)
 
-### Parsing succeeds but I can't read the values?
+### Parsing succeeds but I can't read the values!
 
 99.999% of the time, this is caused by a confusion between arrays and objects.
 
