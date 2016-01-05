@@ -30,5 +30,5 @@ Assuming you installed the library into `<arduino-json>`, you need to add:
 
 You are now ready to follow the instructions:
 
-1. [Parsing JSON](Parsin JSON)
-2. [Generating JSON](Generating JSON)
+1. [Parsing JSON](Decoding-JSON)
+2. [Generating JSON](Encoding-JSON)
