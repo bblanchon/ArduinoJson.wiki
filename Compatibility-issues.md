@@ -1,13 +1,15 @@
 Despite the effort on writing portable code, there are compatibility issues with a few platform.
 
-## Energia, Stino and other alternative IDEs
+## Arduion 1.0.x, Energia, Stino and other alternative IDEs
 
 Energia is a fork or Arduino IDE for TI devices. It has not been updated for the new Arduino library layout.
 
 Until this gets fix, you need to download the "old-layout" package:
 
-* ~~[ArduinoJson-v5.0.4.zip](https://github.com/bblanchon/ArduinoJson/releases)~~
-* [ArduinoJson-v5.0.4-old-layout.zip](https://github.com/bblanchon/ArduinoJson/releases)
+* ~~[ArduinoJson-v5.0.7.zip](https://github.com/bblanchon/ArduinoJson/releases)~~
+* [ArduinoJson-v5.0.7-old-layout.zip](https://github.com/bblanchon/ArduinoJson/releases)
+
+For Arduino 1.0.x, see issue [#189](https://github.com/bblanchon/ArduinoJson/issues/189).
 
 For energia, see issues [#43](https://github.com/bblanchon/ArduinoJson/issues/43), [#97](https://github.com/bblanchon/ArduinoJson/issues/97), [#114](https://github.com/bblanchon/ArduinoJson/issues/114) and [#116](https://github.com/bblanchon/ArduinoJson/issues/116)
 
