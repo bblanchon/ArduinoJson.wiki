@@ -366,7 +366,7 @@ Also you can see that neither `JsonArray` nor `JsonObject` leak out of the seria
 
 ### How to fix error "Ambiguous overload for 'operator='"
 
-There is a case where you need the compiler: it's when you convert a `JsonVariant` to a `String`.
+There is a case where you need to help the compiler: it's when you convert a `JsonVariant` to a `String`.
 
 For example:
 
