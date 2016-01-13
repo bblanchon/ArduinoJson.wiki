@@ -5,6 +5,7 @@ Welcome to the user manual for the Arduino JSON library, an elegant and efficien
 #### Installation
 - [Using the library with Arduino](Using the library with Arduino)
 - [Using the library without Arduino](Using the library without Arduino)
+- [Using the library in a CMake project](Using the library in a CMake project)
 
 #### User guide
 - [Quick start](Quick Start)
