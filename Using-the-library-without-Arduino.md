@@ -16,7 +16,7 @@ Step 2: Generate the `Makefile` for your environment
 
 Step 3: Build
 
-	make
+    make
 
 ## File paths
 
