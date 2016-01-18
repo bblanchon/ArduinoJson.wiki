@@ -1,6 +1,6 @@
 Despite the effort on writing portable code, there are compatibility issues with a few platform.
 
-## Arduion 1.0.x, Energia, Stino and other alternative IDEs
+## Arduino 1.0.x, Energia, Stino and other alternative IDEs
 
 Energia is a fork or Arduino IDE for TI devices. It has not been updated for the new Arduino library layout.
 
