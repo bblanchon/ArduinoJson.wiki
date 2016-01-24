@@ -104,3 +104,34 @@ Throwing<DynamicJsonBuffer> jsonBuffer;
 ```
 
 See issue [#205](https://github.com/bblanchon/ArduinoJson/issues/205).
+
+## Reuse JsonBuffer
+
+:warning: **JsonBuffer are designed to be non reusable.**
+
+:warning: **This is on purpose and this is actually here to help!**
+
+:warning: **It prevents memory leaks and dangling pointer.**
+
+:warning: **This section is only intended to insane people who deliberately ignores the recommendation of the library author.**
+
+:warning: [READ THE FAQ BEFORE USING THIS!!!!!!!](https://github.com/bblanchon/ArduinoJson/wiki/FAQ#how-to-reuse-a-jsonbuffer)
+
+
+Here is how you can write your own `clear()` function:
+
+```c++
+template<typename T>
+void clear(T& instance)
+{
+    instance = T();
+}
+```
+
+To use it in your code:
+
+```c++
+clear(jsonBuffer);
+```
+
+See issues [#72](https://github.com/bblanchon/ArduinoJson/issues/72), [#115](https://github.com/bblanchon/ArduinoJson/issues/115), [#141](https://github.com/bblanchon/ArduinoJson/issues/141)
