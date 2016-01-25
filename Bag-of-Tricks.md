@@ -36,7 +36,8 @@ class BufferedPrint : public Print {
 To use this in your code:
 
 ```c++
-root.printTo(BufferedPrint<256>(Serial));
+BufferedPrint<256> bufferedPrint(Serial)
+root.printTo(bufferedPrint);
 ```
 
 See issue [#166](https://github.com/bblanchon/ArduinoJson/issues/166).
