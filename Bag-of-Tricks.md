@@ -71,7 +71,9 @@ class ChunkPrint : public Print {
 To use this in your code:
 
 ```c++
-root.printTo(ChunkPrint(Serial,10,20)); // print only range [10,20[
+// print only range [10,20[
+ChunkPrint chunkPrint(Serial,10,20);
+root.printTo(chunkPrint);
 ```
 
 See issue [#206](https://github.com/bblanchon/ArduinoJson/issues/206).
