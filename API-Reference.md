@@ -190,7 +190,7 @@ A shortcut for `JsonArray::get()` and `JsonArray::set()`, with an array-like syn
 
 ```c++
 JsonVariant& operator[](size_t index);
-const JsonVariant& operator[](size_t index);
+const JsonVariant& operator[](size_t index) const;
 ```
 
 ##### Arguments
@@ -698,18 +698,43 @@ const char* value2 = object.get<const char*>("toto"); // returns NULL
 ```
 
 
+### JsonObject::operator[]
+
+##### Description
+
+A shortcut for `JsonObject::get()` and `JsonObject::set()`, with a map-like syntax.
+
+##### Signatures
+
+```c++
+JsonVariant& operator[](const char* key);
+JsonVariant& operator[](const String& key);
+const JsonVariant& operator[](const cahr* key) const;
+const JsonVariant& operator[](const String& key) const;
+```
+
+##### Arguments
+
+`key`: the key that the value will be associated to.
+
+##### Return value
+
+A reference to the `JsonVariant` in the object.
+
+##### Example
+
+```c++
+JsonObject& object = jsonBuffer::createObject();
+object["hello"] = "world";
+const char* world = object["hello"];
+```
+
+
 :construction:
 
 :construction: Below this line, the writing is still in progress...
 
 :construction:
-
-#### JsonArray::operator[]
-##### Description
-##### Signatures
-##### Arguments
-##### Return value
-##### Example
 
 #### JsonArray::removeAt()
 ##### Description
