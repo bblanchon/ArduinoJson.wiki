@@ -22,6 +22,7 @@ Welcome to the user manual for the Arduino JSON library, an elegant and efficien
 
 #### Blog posts
 
+* [Announcement of v5.1](https://blog.benoitblanchon.fr/arduino-json-v5-1/), in January 2016
 * [Announcement of v5.0](https://blog.benoitblanchon.fr/arduino-json-v5-0/), in September 2015
 * [Announcement of v4.0](https://blog.benoitblanchon.fr/arduino-json-v4-0/), in November 2014
 * [Announcement of v3.0](https://blog.benoitblanchon.fr/arduino-json-v3-0/), in July 2014
