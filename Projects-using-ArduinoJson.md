@@ -89,3 +89,9 @@ https://github.com/firepick1/FireStep
 Emulate a Philips Hue bridge running on an ESP8266 using the Arduino IDE and addressable WS2812b NeoPixels.
 
 https://github.com/probonopd/ESP8266HueEmulator
+
+## Key.Zone
+
+Inspired by various Home Automation Systems. The arduino devices receive data (via radios) in JSON format and process/react and return in JSON again. Core logic revolves around ArduinoJson. Thanks a lot.
+
+https://key.zone
