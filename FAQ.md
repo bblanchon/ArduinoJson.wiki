@@ -319,6 +319,7 @@ will generate:
 }
 ```
 
+See issues [#51](https://github.com/bblanchon/ArduinoJson/issues/51), [#252](https://github.com/bblanchon/ArduinoJson/issues/252) and [#264](https://github.com/bblanchon/ArduinoJson/issues/264)
 
 
 ### The first serialization succeeds, why do the next ones fail?
