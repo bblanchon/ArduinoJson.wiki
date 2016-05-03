@@ -6,7 +6,7 @@ By Mario Vernari
 
 *Simple telemetry/telecontrol system based on Microsoft Azure*
 
-![Azure Veneziano](https://highfieldtales.files.wordpress.com/2014/12/wp_000868.jpg?w=620&h=465)
+![Azure Veneziano](images/AzureVeneziano.jpg)
 
 https://highfieldtales.wordpress.com/2014/12/29/azure-veneziano-linkit-one/
 https://github.com/highfield/azure-veneziano
@@ -17,7 +17,7 @@ By Jonathan Eskow
 
 *The Blinkerdoo is a fun project that introduces the Spark Core microcontroller and Spark Core Internet Button and teaches beginner to intermediate Arduino syntax and coding skills.*
 
-![Blinkerdoo](http://cdn.instructables.com/FTQ/LH4F/I2VRAZV8/FTQLH4FI2VRAZV8.MEDIUM.jpg)
+![Blinkerdoo](images/Blinkerdoo.jpg)
 
 http://www.instructables.com/id/Blinkerdoo-with-SparkCore/
 http://www.hackster.io/EskFab/blinkerdoo-with-sparkcore
@@ -26,7 +26,7 @@ http://www.hackster.io/EskFab/blinkerdoo-with-sparkcore
 
 By Zeflo
 
-![ESP8266 weather display](http://zeflo.com/wp-content/uploads/2014/09/DSC_1987-569x281.jpg)
+![ESP8266 weather display](images/Esp8266WeatherDisplayZeflo.jpg)
 
 http://zeflo.com/2014/esp8266-weather-display/
 
@@ -34,7 +34,7 @@ http://zeflo.com/2014/esp8266-weather-display/
 
 By Robert Murphy
 
-![ESP8266 weather display](https://2.bp.blogspot.com/-7AEs9wHT8cA/VKRWC9j0wYI/AAAAAAAALxE/61Rep-rb7e8/s1600/2014-12-31%2B11.52.43.jpg)
+![ESP8266 weather display](images/Esp8266WeatherDisplayRobertMurphy.jpg)
 
 http://thisoldgeek.blogspot.fr/2015/01/esp8266-weather-display.html
 
@@ -132,15 +132,15 @@ http://www.instructables.com/id/Arduino-TFT-Forecast-Weather-Station-with-ESP826
 
 by beegee1962
 
-http://www.instructables.com/id/ESP8266-WiFi-Controlled-Aircon-Remote/
-
 > This Instructable is about my small project to automatically switch on the aircon if enough energy is produced by the solar panels.
+
+* http://www.instructables.com/id/ESP8266-WiFi-Controlled-Aircon-Remote/
 
 ![ESP8266 WiFi controlled aircon remote](http://cdn.instructables.com/FZN/TF40/IJAACJOP/FZNTF40IJAACJOP.MEDIUM.jpg)
 
 ## Windows Virtual Shields for Arduino
 
-https://github.com/ms-iot/virtual-shields-arduino
-https://github.com/ms-iot/virtual-shields-universal
-
 > This project lets an Arduino sketch control a device running Windows 10 - be it a PC, a Windows Phone, or even a Raspberry Pi 2. The only code you write is to an Arduino sketch.
+
+* https://github.com/ms-iot/virtual-shields-arduino
+* https://github.com/ms-iot/virtual-shields-universal
