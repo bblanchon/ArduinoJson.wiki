@@ -55,7 +55,7 @@ Until this gets fixed, just insert the following line in your local `cores/ardui
 On Windows, the file is likely to be located here:
 
 ```
-%LOCALAPPDATA%\Arduino15\packages\Intel\hardware\i586\1.6.7+1.0\cores\arduino\Arduino\WString.h
+%LOCALAPPDATA%\Arduino15\packages\Intel\hardware\i586\1.6.7+1.0\cores\arduino\WString.h
 ```
 
 on mac
