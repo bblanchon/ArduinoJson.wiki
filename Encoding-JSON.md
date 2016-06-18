@@ -51,7 +51,7 @@ See also:
 
 ## Step 2: Build object tree in memory
 
-Once the `JsonBuffer` is ready, can use it to build your in-memory representation of the JSON string.
+Once the `JsonBuffer` is ready, you can use it to build your in-memory representation of the JSON string.
 
 #### Arrays
 
