@@ -18,7 +18,7 @@ You don't even need to close Arduino, just re-open the library manager.
 
 ### For older Arduino IDE
 
-You needed [download the zip package](https://github.com/bblanchon/ArduinoJson/releases) and extract it to:
+You needed to [download the zip package](https://github.com/bblanchon/ArduinoJson/releases) and extract it to:
 
     <your Arduino Sketch folder>/libraries/ArduinoJson
 
