@@ -3,7 +3,7 @@ If you don't use the Arduino IDE, please read [Using the library without Arduino
 
 ## Install the library
 
-### For Arduino 1.6.x and superior
+### For Arduino 1.6.x and above
 
 ArduinoJson is available in Arduino's Library Manager.
 You can automatically install it from there.
