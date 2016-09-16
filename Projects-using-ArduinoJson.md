@@ -162,3 +162,13 @@ by Lieven Merckx
 > An Arduino based hydroponics Operating System built for any scale hydroponic farm that wants to fully automate nutrient and PH dosing. The DRO-Matic (automatic hydroponics) has been built to allow users to create, configure and share projects called "crops" by interfacing with an external MicroSD card. A single DRO-Matic crop disk size (SD card) can very, but in extreme instances large crop configurations were found to be under 3MB.
 
 * https://github.com/devinrayolsen/DRO-Matic
+
+## ESP8266 Arduino Weather Display
+
+By [educ8s.tv](http://www.educ8s.tv)
+
+*A Simple Weather Display based on the ESP8266 WiFi chip and the Arduino platform. It downloads Weather Data from the weathermap.org website.*
+
+![ESP8266 based Weather Display](http://educ8s.tv/wp-content/uploads/2016/09/weather-display.png)
+
+http://educ8s.tv/esp8266-weather-display/
