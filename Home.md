@@ -15,8 +15,8 @@ Welcome to the user manual for the Arduino JSON library, an elegant and efficien
 - [Examples](Examples)
 - [Avoiding pitfalls](Avoiding pitfalls)
 - ~~[Migrating code to new the API](Migrating code to the new API)~~ (obsolete)
-- [Compatibility issues](Compatibility issues)
-- [F.A.Q (Frequently Asked Questions)](FAQ)
+- [Compatibility issues :warning:](Compatibility issues)
+- [F.A.Q (Frequently Asked Questions) :question:](FAQ)
 - [API Reference](API Reference)
 - [Bag of Tricks](Bag of Tricks)
 
