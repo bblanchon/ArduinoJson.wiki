@@ -19,7 +19,7 @@ Welcome to the user manual for the Arduino JSON library, an elegant and efficien
 - [F.A.Q (Frequently Asked Questions) :confused:](FAQ)
 - [API Reference](API Reference)
 - [Bag of Tricks](Bag of Tricks)
-- [JsonBuffer size calculator](https://rawgit.com/bblanchon/ArduinoJson/master/scripts/buffer-size-calculator.html)
+- [JsonBuffer size calculator](https://bblanchon.github.io/ArduinoJson/)
 
 #### Blog posts
 
