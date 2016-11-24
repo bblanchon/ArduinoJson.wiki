@@ -852,7 +852,6 @@ error: ambiguous overload for 'operator=' (operand types are 'String' and 'Ardui
 The solution is to remove the ambiguity with any of the following replacement:
 
 ```c++
-ssid = (String)network["ssid"];
 ssid = (const char*)network["ssid"];
 ssid = network["ssid"].asString();
 ssid = network["ssid"].as<const char*>();
