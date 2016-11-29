@@ -189,3 +189,13 @@ By [educ8s.tv](http://www.educ8s.tv)
 ![ESP8266 based Weather Display](http://educ8s.tv/wp-content/uploads/2016/09/weather-display.png)
 
 http://educ8s.tv/esp8266-weather-display/
+
+## ESP8266 Lifx Library
+
+By [joeybab3](http://www.joeybabcock.me/)
+
+*A library for toggling power/reading status of LIFX bulbs.*
+
+![Lifx Library for Arduino](http://educ8s.tv/wp-content/uploads/2016/09/weather-display.png)
+
+http://www.joeybabcock.me/blog/projects/arduino-lifx-api-control-library-for-esp8266/
