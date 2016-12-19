@@ -184,7 +184,7 @@ by Lieven Merckx
 
 By [educ8s.tv](http://www.educ8s.tv)
 
-*A Simple Weather Display based on the ESP8266 WiFi chip and the Arduino platform. It downloads Weather Data from the weathermap.org website.*
+*A Simple Weather Display based on the ESP8266 WiFi chip and the Arduino platform. It downloads Weather Data from the openweathermap.org website.*
 
 ![ESP8266 based Weather Display](http://educ8s.tv/wp-content/uploads/2016/09/weather-display.png)
 
@@ -199,3 +199,14 @@ By [joeybab3](http://www.joeybabcock.me/)
 ![Lifx Library for Arduino](http://educ8s.tv/wp-content/uploads/2016/09/weather-display.png)
 
 http://www.joeybabcock.me/blog/projects/arduino-lifx-api-control-library-for-esp8266/
+
+## Art Deco Weather Forecast Display
+
+By [educ8s.tv](http://www.educ8s.tv)
+
+*An Art Deco Weather Forecast Display with a 3D printed wood enclosure. It uses a Wemos D1 mini board and a 1.8" Color TFT display. It retrieves the Weather forecast from the openweathermap.org website.*
+
+![Art Deco Weather Forecast Display](http://educ8s.tv/wp-content/uploads/2016/12/cover2_small.jpg)
+
+ 📥 http://educ8s.tv/art-deco-weather-forecast-display
+
