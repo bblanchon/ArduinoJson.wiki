@@ -1,7 +1,3 @@
-Welcome to the user manual for the Arduino JSON library, an elegant and efficient JSON library for embedded systems.
-
-## Table of content
-
 #### Installation
 - [Using the library with Arduino](Using the library with Arduino)
 - [Using the library without Arduino](Using the library without Arduino)
