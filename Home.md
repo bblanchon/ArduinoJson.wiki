@@ -16,7 +16,7 @@ Welcome to the user manual for the Arduino JSON library, an elegant and efficien
 - [Avoiding pitfalls](Avoiding pitfalls)
 - ~~[Migrating code to new the API](Migrating code to the new API)~~ (obsolete)
 - [Compatibility issues](Compatibility issues)
-- [F.A.Q (Frequently Asked Questions) :confused:](FAQ)
+- [F.A.Q (Frequently Asked Questions) :confused:](https://bblanchon.github.io/ArduinoJson/faq/)
 - [API Reference](API Reference)
 - [Bag of Tricks](Bag of Tricks)
 - [JsonBuffer size calculator](https://bblanchon.github.io/ArduinoJson/)
