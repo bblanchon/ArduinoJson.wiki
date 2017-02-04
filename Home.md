@@ -13,7 +13,7 @@
 - ~~[Migrating code to new the API](Migrating code to the new API)~~ (obsolete)
 - [Compatibility issues](Compatibility issues)
 - [F.A.Q (Frequently Asked Questions) :confused:](https://bblanchon.github.io/ArduinoJson/faq/)
-- [API Reference](API Reference)
+- [API Reference](https://bblanchon.github.io/ArduinoJson/api/)
 - [Bag of Tricks](Bag of Tricks)
 - [ArduinoJson Assistant](https://bblanchon.github.io/ArduinoJson/assistant/)
 
