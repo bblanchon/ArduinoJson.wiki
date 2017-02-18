@@ -1,19 +1,19 @@
-#### Installation
-- [Using the library with Arduino](Using the library with Arduino)
-- [Using the library without Arduino](Using the library without Arduino)
-- [Using the library in a CMake project](Using the library in a CMake project)
+- [Quick start](Quick Start)
 
 #### User guide
-- [Quick start](Quick Start)
-- [Memory model](Memory model)
-- [Decoding JSON](Decoding JSON)
-- [Encoding JSON](Encoding JSON)
-- [Examples](Examples)
-- [Avoiding pitfalls](Avoiding pitfalls)
-- ~~[Migrating code to new the API](Migrating code to the new API)~~ (obsolete)
-- [Compatibility issues](Compatibility issues)
-- [F.A.Q (Frequently Asked Questions) :confused:](https://bblanchon.github.io/ArduinoJson/faq/)
+
+- [Installation](https://bblanchon.github.io/ArduinoJson/doc/installation/)
+- [Decoding JSON](https://bblanchon.github.io/ArduinoJson/doc/decoding/)
+- [Encoding JSON](https://bblanchon.github.io/ArduinoJson/doc/encoding/)
+- [Memory model](https://bblanchon.github.io/ArduinoJson/doc/memory/)
+- [Avoiding pitfalls](https://bblanchon.github.io/ArduinoJson/doc/pitfalls/)
 - [API Reference](https://bblanchon.github.io/ArduinoJson/api/)
+- ~~[Migrating code to new the API](Migrating code to the new API)~~ (obsolete)
+
+#### Resources
+
+- [F.A.Q (Frequently Asked Questions) :confused:](https://bblanchon.github.io/ArduinoJson/faq/)
+- [Examples](Examples)
 - [Bag of Tricks](Bag of Tricks)
 - [ArduinoJson Assistant](https://bblanchon.github.io/ArduinoJson/assistant/)
 
