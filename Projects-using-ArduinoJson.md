@@ -237,7 +237,7 @@ Link: https://github.com/chkr1011/HA4IoT
 ### WebApp
 ![App screens](https://github.com/chkr1011/CK.HomeAutomation/raw/master/Media/Screens/App_1.png?raw=true)
 
-##ESP32 support
+#ESP32 support
 
 By [techtutorialsx.com](https://techtutorialsx.com)
 
