@@ -25,6 +25,7 @@
 * [Announcement of v3.0](https://blog.benoitblanchon.fr/arduino-json-v3-0/), in July 2014
 * [Announcement of v2.0](https://blog.benoitblanchon.fr/arduino-json-v2-0/), in July 2014
 * [Announcement of v1.0](https://blog.benoitblanchon.fr/arduino-json-parser/), in January 2014
+* [Details of the float to string conversion](http://blog.benoitblanchon.fr/lightweight-float-to-string/)
 
 #### Misc
 - [[Contributing]]
