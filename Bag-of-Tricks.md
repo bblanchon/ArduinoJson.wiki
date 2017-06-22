@@ -410,7 +410,7 @@ JsonVariant clone(JsonBuffer& jb, JsonVariant prototype)
     const JsonObject& protoObj = prototype;
     JsonObject& newObj = jb.createObject();
     for (const auto& kvp : protoObj) {
-      newObj[kvp.key] = clone(jb, kvp.value);
+      newObj[clone(jb, kvp.key)] = clone(jb, kvp.value);
     }
     return newObj;
   }
