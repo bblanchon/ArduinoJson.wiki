@@ -193,6 +193,8 @@ by Lieven Merckx
 
 * https://github.com/devinrayolsen/DRO-Matic
 
+![](http://img.youtube.com/vi/qz0-sktose0/0.jpg)
+
 ## ESP8266 Arduino Weather Display
 
 By [educ8s.tv](http://www.educ8s.tv)
