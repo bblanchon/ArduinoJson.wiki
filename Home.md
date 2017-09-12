@@ -1,6 +1,6 @@
 - [[Quick start]]
 
-#### User guide
+#### Funções
 
 - [Installation](https://bblanchon.github.io/ArduinoJson/doc/installation/)
 - [Decoding JSON](https://bblanchon.github.io/ArduinoJson/doc/decoding/)
