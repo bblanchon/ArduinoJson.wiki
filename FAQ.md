@@ -1,1 +1,1 @@
-🚚 The FAQ has been moved to https://bblanchon.github.io/ArduinoJson/faq/ 🚚 
+🚚 The FAQ has been moved to https://arduinojson.org/faq/ 🚚 

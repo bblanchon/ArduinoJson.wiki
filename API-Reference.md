@@ -1,1 +1,1 @@
-🚚 This page has been moved to https://bblanchon.github.io/ArduinoJson/api/ 🚚
+🚚 This page has been moved to https://arduinojson.org/api/ 🚚

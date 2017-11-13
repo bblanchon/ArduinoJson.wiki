@@ -1,1 +1,1 @@
-🚚 This page has been moved to https://bblanchon.github.io/ArduinoJson/doc/encoding/ 🚚
+🚚 This page has been moved to https://arduinojson.org/doc/encoding/ 🚚
