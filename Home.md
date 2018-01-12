@@ -1,0 +1,1 @@
+This wiki is closed, please visit [arduinojson.org](https://arduinojson.org/?utm_source=wiki)
