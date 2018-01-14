@@ -1,1 +1,1 @@
-This wiki is closed, please visit [arduinojson.org](https://arduinojson.org/?utm_source=github.com&utm_medium=wiki)
+This wiki is closed, please visit [arduinojson.org](https://arduinojson.org/?utm_source=github&utm_medium=wiki)
